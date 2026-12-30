@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Moises" />
+    <title>Web Kitty TTS</title>
+    <script type="module" crossorigin src="../popup/popup.js"></script>
+    <link rel="modulepreload" crossorigin href="../chunks/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="../chunks/messages-DLqbIvjs.js">
+    <link rel="modulepreload" crossorigin href="../chunks/models-D9vUR-nQ.js">
+    <link rel="modulepreload" crossorigin href="../chunks/tab-helpers-XzIWhGKU.js">
+    <link rel="stylesheet" crossorigin href="../popup/popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div class="brand">
+          <img src="data:image/png;base64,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" alt="Web Kitty TTS" class="logo" />
+          <div>
+            <h1>Web Kitty TTS</h1>
+            <p class="subtitle">Local KittenTTS v0.8 · by Moises</p>
+          </div>
+        </div>
+        <button id="themeToggle" class="icon-btn" type="button" title="Cycle theme (System / Light / Dark)" aria-label="Toggle theme">
+          ◐
+        </button>
+      </header>
+
+      <section class="card controls">
+        <label class="field">
+          <span>Model</span>
+          <select id="modelSelect"></select>
+        </label>
+
+        <label class="field">
+          <span>Runtime</span>
+          <select id="runtimeSelect">
+            <option value="wasm">CPU (default)</option>
+            <option value="webgpu">GPU · WebGPU (experimental)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Voice</span>
+          <select id="voiceSelect"></select>
+        </label>
+
+        <label class="field">
+          <div class="field-row">
+            <span>Speed</span>
+            <output id="speedValue" for="speedSlider">1.0×</output>
+          </div>
+          <input id="speedSlider" type="range" min="0.5" max="2.0" step="0.1" value="1.0" />
+        </label>
+
+        <label class="toggle">
+          <input id="playerToggle" type="checkbox" checked />
+          <span>Show floating player on page</span>
+        </label>
+      </section>
+
+      <section class="actions">
+        <button id="readSelectionBtn" class="btn btn-primary" type="button">Read selection</button>
+        <button id="readPageBtn" class="btn btn-secondary" type="button">Read this page</button>
+      </section>
+
+      <section class="actions actions-row">
+        <button id="pauseBtn" class="btn btn-ghost" type="button" disabled>Pause</button>
+        <button id="stopBtn" class="btn btn-ghost" type="button" disabled>Stop</button>
+        <button id="saveWavBtn" class="btn btn-ghost" type="button" disabled>Save WAV</button>
+      </section>
+
+      <section class="card diagnostics">
+        <div class="diag-header">
+          <span>Diagnostics</span>
+          <span id="statusBadge" class="badge">Idle</span>
+        </div>
+        <dl class="diag-grid">
+          <div>
+            <dt>Model</dt>
+            <dd id="diagModel">Not loaded</dd>
+          </div>
+          <div>
+            <dt>Runtime</dt>
+            <dd id="diagRuntime">cpu (WASM, 1 thread)</dd>
+          </div>
+          <div>
+            <dt>Sample rate</dt>
+            <dd id="diagRate">24 kHz mono</dd>
+          </div>
+          <div>
+            <dt>Last gen</dt>
+            <dd id="diagGen">—</dd>
+          </div>
+        </dl>
+        <p id="errorBox" class="error-box" hidden></p>
+        <details id="diagnosticsDetails" class="diag-details">
+          <summary>
+            <span>Event log</span>
+            <span class="diag-summary-hint">Show / hide</span>
+          </summary>
+          <div class="diag-log-content">
+            <div class="diag-log-header"><span>Recent events</span><button id="copyDiagnosticsBtn" type="button">Copy</button></div>
+            <pre id="diagnosticLog" class="diagnostic-log">Waiting for diagnostic events.</pre>
+          </div>
+        </details>
+      </section>
+
+      <footer class="footer">
+        <span>Shortcut: <kbd>Alt+Shift+K</kbd></span>
+        <span>Author: Moises</span>
+      </footer>
+    </main>
+
+  </body>
+</html>

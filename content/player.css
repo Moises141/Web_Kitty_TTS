@@ -1,0 +1,107 @@
+/* Web Kitty TTS Floating Player Overlay — Author: Moises */
+
+.wktts-player {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(20, 26, 46, 0.94);
+  color: #f1f5f9;
+  border: 1px solid rgba(94, 234, 212, 0.35);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(10px);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.wktts-brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.wktts-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #5eead4;
+  box-shadow: 0 0 8px rgba(94, 234, 212, 0.7);
+}
+
+.wktts-status {
+  color: #e2e8f0;
+  max-width: 170px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wktts-meta {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.wktts-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wktts-btn {
+  appearance: none;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.wktts-btn:hover:not(:disabled) {
+  background: rgba(94, 234, 212, 0.2);
+  border-color: rgba(94, 234, 212, 0.6);
+}
+
+.wktts-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.wktts-close {
+  padding: 2px 8px;
+  font-size: 15px;
+  line-height: 1;
+}
+
+@media (prefers-color-scheme: light) {
+  .wktts-player {
+    background: rgba(255, 255, 255, 0.96);
+    color: #0f172a;
+    border-color: rgba(15, 118, 110, 0.28);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+  }
+
+  .wktts-status {
+    color: #1e293b;
+  }
+
+  .wktts-meta {
+    color: #475569;
+  }
+
+  .wktts-btn {
+    background: #f1f5f9;
+    color: #0f172a;
+    border-color: #cbd5e1;
+  }
+}
